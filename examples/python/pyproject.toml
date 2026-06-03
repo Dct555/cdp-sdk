@@ -5,7 +5,7 @@ requires-python = ">=3.10"
 dependencies = [
     "cdp-sdk",
     "solana>=0.36.6",
-    "web3>=7.6.0",
+    "web3>=7.15.0",
     "dotenv",
     "base58>=2.1.1",
 ]
